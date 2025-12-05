@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mueed Aayan | Life Sciences Researcher</title>
+    <style>
+        :root {
+            --primary: #003366; /* Academic Blue */
+            --secondary: #f4f4f4;
+            --text: #333;
+            --accent: #0056b3;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        /* Layout Utilities */
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: 60px 0;
+        }
+
+        /* Header */
+        header {
+            background: #fff;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 70px;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--accent);
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: var(--secondary);
+            padding: 80px 20px;
+        }
+
+        .hero-text {
+            flex: 1;
+            padding-right: 40px;
+        }
+
+        .hero-text h1 {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .hero-text h2 {
+            font-size: 1.5rem;
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        .hero-img img {
+            width: 300px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #fff;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: #fff;
+            padding: 10px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: var(--accent);
+        }
+
+        /* Section Headings */
+        h3.section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Education & Experience Cards */
+        .card-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--primary);
+        }
+
+        .card h4 {
+            margin-top: 0;
+            color: var(--primary);
+        }
+
+        .date {
+            font-style: italic;
+            color: #777;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        /* Publications List */
+        .publication-item {
+            background: #fff;
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 5px;
+            border: 1px solid #ddd;
+        }
+
+        /* Skills Tags */
+        .skill-tag {
+            display: inline-block;
+            background: #e0e7ff;
+            color: var(--primary);
+            padding: 5px 15px;
+            border-radius: 20px;
+            margin: 5px;
+            font-size: 0.9rem;
+        }
+
+        /* Contact Footer */
+        footer {
+            background: var(--primary);
+            color: #fff;
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: underline;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .hero {
+                flex-direction: column-reverse;
+                text-align: center;
+            }
+            .hero-text {
+                padding-right: 0;
+                margin-top: 20px;
+            }
+            nav ul {
+                display: none; /* Simple hiding for mobile for this demo */
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Mueed Aayan</div>
+                <ul>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#research">Research</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero" id="about">
+        <div class="container" style="display:flex; align-items:center; flex-wrap:wrap;">
+            <div class="hero-text">
+                <h1>Mueed Aayan</h1>
+                <h2>Researcher in Life Sciences & Zoology</h2>
+                <p>
+                    A dedicated researcher with a <strong>BS in Zoology (CGPA 3.41/4.0)</strong> from The Islamia University of Bahawalpur. 
+                    I specialize in pharmacology, vaccine efficacy, and biodiversity. I am a published author in <em>Springer</em> 
+                    and certified in Drug Discovery by UCSD.
+                </p>
+                <a href="#contact" class="btn">Contact Me</a>
+            </div>
+            <div class="hero-img">
+                <img src="Photo.png" alt="Mueed Aayan Headshot">
+            </div>
+        </div>
+    </section>
+
+    <section id="education">
+        <div class="container">
+            <h3 class="section-title">Education</h3>
+            <div class="card-grid">
+                <div class="card">
+                    <h4>BS Zoology</h4>
+                    <span class="date">2021 – 2025</span>
+                    <p><strong>The Islamia University of Bahawalpur</strong></p>
+                    <p>CGPA: 3.41 / 4.00 (77.57%)</p>
+                    <p><em>Honors:</em> Top 10 in class, Class Representative.</p>
+                </div>
+                <div class="card">
+                    <h4>Intermediate (Pre-Medical)</h4>
+                    <span class="date">2018 – 2020</span>
+                    <p><strong>BISE Bahawalpur</strong></p>
+                    <p>Grade: A (848/1100)</p>
+                </div>
+                <div class="card">
+                    <h4>Matriculation (Science)</h4>
+                    <span class="date">2016 – 2018</span>
+                    <p><strong>BISE Bahawalpur</strong></p>
+                    <p>Grade: A+ (1013/1100)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="research" style="background-color: var(--secondary);">
+        <div class="container">
+            <h3 class="section-title">Research & Publications</h3>
+            
+            <div class="publication-item">
+                <h4>Published Paper (2025)</h4>
+                <p><strong>Title:</strong> The efficacy of egg albumin nanoparticles adjuvanted Clostridium perfringens type D toxoid vaccine in rabbits.</p>
+                <p><em>Journal:</em> Springer</p>
+                <a href="https://link.springer.com/article/10.1007/s42770-024-01589-3" target="_blank">View Publication</a>
+            </div>
+
+            <div class="publication-item">
+                <h4>Working Papers</h4>
+                <ul>
+                    <li>Positive and negative regulation of BATF gene in body (Target: Jan 2026)</li>
+                    <li>Isolation and Identification of Clostridium perfringens type D from Chickens</li>
+                </ul>
+            </div>
+
+            <div class="publication-item">
+                <h4>Internship Experience</h4>
+                <p><strong>Farooq Diagnostic Centre</strong> (May 2024 – Aug 2024)</p>
+                <p>Gained practical laboratory experience in diagnostic procedures.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h3 class="section-title">Skills & Certifications</h3>
+            
+            <div class="card-grid">
+                <div class="card">
+                    <h4>Specialized Courses (Coursera)</h4>
+                    <ul style="padding-left: 20px;">
+                        <li>Drug Discovery (UCSD)</li>
+                        <li>Drug Development (UCSD)</li>
+                        <li>Medical Neuroscience (Duke University)</li>
+                        <li>Cancer Biology (Johns Hopkins - Ongoing)</li>
+                        <li>Chinese Culture (Nanjing University)</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h4>Technical Skills</h4>
+                    <div>
+                        <span class="skill-tag">SPSS & STATA</span>
+                        <span class="skill-tag">Bacterial Bioinformatics</span>
+                        <span class="skill-tag">Graphic Design</span>
+                        <span class="skill-tag">MS Office</span>
+                        <span class="skill-tag">Research Methodology</span>
+                    </div>
+                    <br>
+                    <h4>Languages</h4>
+                    <div>
+                        <span class="skill-tag">English (Proficient)</span>
+                        <span class="skill-tag">Urdu (Native)</span>
+                        <span class="skill-tag">Punjabi (Native)</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <h3>Contact Me</h3>
+            <p>Bahawalnagar, Punjab, Pakistan</p>
+            <p>Email: <a href="mailto:s21bzool1m01039@iub.edu.pk">s21bzool1m01039@iub.edu.pk</a></p>
+            <p>Phone: +92 307 4999956</p>
+            <p style="margin-top:20px; font-size: 0.8rem;">&copy; 2025 Mueed Aayan. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
